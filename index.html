@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love You Any ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff4d6d,#ff8fa3);
+font-family:sans-serif;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+text-align:center;
+width:300px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+color:#ff4d6d;
+}
+
+button{
+padding:12px 20px;
+border:2px solid #ff4d6d;
+background:transparent;
+color:#ff4d6d;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#ff4d6d;
+color:white;
+transform:scale(1.1);
+}
+
+#letter{
+display:none;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>💌 For Any</h1>
+
+<button onclick="openLetter()">Open Letter</button>
+
+<div id="letter">
+
+<p>
+Any ❤️  
+Tum meri life ka sabse beautiful part ho.  
+Jab tum smile karti ho to sab kuch perfect lagta hai.
+</p>
+
+<p>I Love You 💖</p>
+
+</div>
+
+</div>
+
+<script>
+
+function openLetter(){
+document.getElementById("letter").style.display="block";
+}
+
+</script>
+
+</body>
+  </html>
